@@ -1,0 +1,55 @@
+{
+  "profile": {
+    "username": "bhavesh1411-cyber",
+    "name": "Bhavesh Gupta",
+    "url": "https://github.com/bhavesh1411-cyber",
+    "followers": 5,
+    "public_repositories": 4
+  },
+  "projects": [
+    {
+      "name": "C_Programs",
+      "url": "https://github.com/bhavesh1411-cyber/C_Programs",
+      "description": "A collection of C programs covering language fundamentals, arrays, strings, pointers, structures, and problem solving.",
+      "language": "C",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "languages": {
+        "C": 44609
+      }
+    },
+    {
+      "name": "100_DaysCode",
+      "url": "https://github.com/bhavesh1411-cyber/100_DaysCode",
+      "description": "A 100-day C programming challenge with daily programming exercises.",
+      "language": "C",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "languages": {
+        "C": 110859
+      }
+    },
+    {
+      "name": "cafe",
+      "url": "https://github.com/bhavesh1411-cyber/cafe",
+      "description": "Mist & Mug: an interactive fictional café experience built as a UPES School of Computer Science project.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "languages": {
+        "HTML": 3441695
+      }
+    }
+  ],
+  "leetcode": {
+    "username": "Bhavesh_Gupta14",
+    "url": "https://leetcode.com/u/Bhavesh_Gupta14"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/bhavesh-gupta-3a85b8380",
+    "email": "gbhavesh1411@gmail.com"
+  }
+}

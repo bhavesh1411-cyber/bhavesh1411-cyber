@@ -1,0 +1,32 @@
+{
+  "C": {
+    "label": "C",
+    "glyph": "C",
+    "color": "#8FD694"
+  },
+  "HTML": {
+    "label": "HTML",
+    "glyph": "5",
+    "color": "#FF8A3D"
+  },
+  "GitHub": {
+    "label": "GitHub",
+    "glyph": "GH",
+    "color": "#F3EEE6"
+  },
+  "LinkedIn": {
+    "label": "LinkedIn",
+    "glyph": "in",
+    "color": "#8FD694"
+  },
+  "LeetCode": {
+    "label": "LeetCode",
+    "glyph": "LC",
+    "color": "#FFD45C"
+  },
+  "Email": {
+    "label": "Email",
+    "glyph": "@",
+    "color": "#FF9EB1"
+  }
+}

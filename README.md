@@ -1,0 +1,9 @@
+<div align="center">
+<img src="./profile/cards/header.svg" width="100%" alt="Bhavesh Gupta animated profile header">
+<img src="./profile/cards/about.svg" width="100%" alt="About Bhavesh Gupta">
+<img src="./profile/cards/tech-stack.svg" width="100%" alt="Verified technology orbit">
+</div>
+<table><tr><td width="50%"><img src="./profile/cards/stats.svg" width="100%" alt="GitHub statistics"></td><td width="50%"><img src="./profile/cards/languages.svg" width="100%" alt="Most used languages"></td></tr></table>
+<div align="center"><img src="./profile/cards/streak.svg" width="100%" alt="Contribution streak"><img src="./profile/cards/contribution-tetris.svg" width="100%" alt="Contribution Tetris"><img src="./profile/cards/activity.svg" width="100%" alt="60 day contribution activity"><img src="./profile/cards/trophies.svg" width="100%" alt="Data-supported trophy cabinet"></div>
+<table><tr><td width="50%"><a href="https://github.com/bhavesh1411-cyber/C_Programs"><img src="./profile/cards/project-1.svg" width="100%" alt="C_Programs"></a></td><td width="50%"><a href="https://github.com/bhavesh1411-cyber/100_DaysCode"><img src="./profile/cards/project-2.svg" width="100%" alt="100_DaysCode"></a></td></tr><tr><td width="50%"><a href="https://github.com/bhavesh1411-cyber/cafe"><img src="./profile/cards/project-3.svg" width="100%" alt="cafe"></a></td></tr></table>
+<div align="center"><a href="https://leetcode.com/u/Bhavesh_Gupta14"><img src="./profile/cards/leetcode.svg" width="100%" alt="LeetCode profile"></a><img src="./profile/cards/links.svg" width="100%" alt="Contact links"><p><a href="https://github.com/bhavesh1411-cyber">GitHub</a> · <a href="https://www.linkedin.com/in/bhavesh-gupta-3a85b8380">LinkedIn</a> · <a href="https://leetcode.com/u/Bhavesh_Gupta14">LeetCode</a> · <a href="mailto:gbhavesh1411@gmail.com">Email</a></p><img src="./profile/cards/footer.svg" width="100%" alt="Thanks for stopping by"></div>
